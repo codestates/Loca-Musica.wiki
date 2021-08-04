@@ -1,5 +1,5 @@
 ## DB Schema
 
-<a href="https://dbdiagram.io/d/61010ee12ecb310fc3b338fe">DB Schema 링크</a>
+<a href="https://dbdiagram.io/d/6109da302ecb310fc3bc4492">DB Schema 링크</a>
 
-![Untitled](https://user-images.githubusercontent.com/58920833/127287060-eab35a0c-fb98-4a42-9440-4c5144ecb066.png)
+![overture](https://user-images.githubusercontent.com/58920833/128106983-e8b51a22-8342-453f-bcfc-ac7d340b1c8a.png)
