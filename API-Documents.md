@@ -1,21 +1,3 @@
 ## API Documents
 
-* [API Documents 링크](https://everyreview-everyone.gitbook.io/everyreview/)
-
-![space_01](https://user-images.githubusercontent.com/73898006/127284375-1851280a-4aad-425e-9e7d-b698721f831d.jpg)
-![space_02](https://user-images.githubusercontent.com/73898006/127284395-0658c9d7-ee26-45ae-85dd-b17f33e22ba5.jpg)
-![space_03](https://user-images.githubusercontent.com/73898006/127284406-30b49889-2b19-409f-9e0d-0e5ab06c1e5d.jpg)
-![space_04](https://user-images.githubusercontent.com/73898006/127284413-2731baca-01d3-43d1-a8d8-4bee211cbf5b.jpg)
-![space_05](https://user-images.githubusercontent.com/73898006/127284423-9ca298ec-4a11-457a-b2dc-ccf490993203.jpg)
-![space_06](https://user-images.githubusercontent.com/73898006/127284425-82ac4574-c25e-479b-b487-f4d1e7afb359.jpg)
-![space_07](https://user-images.githubusercontent.com/73898006/127284719-4e24498e-314c-4c89-9620-8b7b752acaf1.jpg)
-![space_08](https://user-images.githubusercontent.com/73898006/127284462-a3c77f6f-baca-451e-8382-9673f1cd2e2c.jpg)
-![space_09](https://user-images.githubusercontent.com/73898006/127284466-e4745bce-4af4-4722-a33b-60d9004e8485.jpg)
-![space_10](https://user-images.githubusercontent.com/73898006/127284472-01c8f7ae-f099-49b2-8886-40dd207ebf20.jpg)
-![space_11](https://user-images.githubusercontent.com/73898006/127284476-1e276a59-c6ec-479e-9217-965423d0ff1e.jpg)
-![space_12](https://user-images.githubusercontent.com/73898006/127284478-0c6de92c-1fcc-4fe8-93d4-4ab70b98e8a4.jpg)
-![space_13](https://user-images.githubusercontent.com/73898006/127284483-5900d4c2-9877-4c67-9c58-3d2b0930e780.jpg)
-![space_14](https://user-images.githubusercontent.com/73898006/127284486-e6031710-9044-44bd-b0d2-177f375bef72.jpg)
-![space_15](https://user-images.githubusercontent.com/73898006/127284488-03f737d0-b28c-494a-b1dc-950f55c66eaf.jpg)
-![space_16](https://user-images.githubusercontent.com/73898006/127284491-a89207a1-ef7d-4428-b332-c5b1e59b5795.jpg)
-![space_17](https://user-images.githubusercontent.com/73898006/127284495-ace7e207-dc38-4df7-8198-418779f1db16.jpg)
+* [API Documents 링크](https://jhoryong.gitbook.io/loca-musica/)
