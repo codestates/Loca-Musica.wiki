@@ -1,2 +1,2 @@
-# 프로젝트 소개: 
-Welcome to the im29project03 wiki!
+# 프로젝트 소개: Loca Musica는 초심자를 위한 뮤지컬 추천 서비스입니다!
+
