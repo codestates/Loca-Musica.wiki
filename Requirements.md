@@ -1,4 +1,4 @@
-* Bare minimum requirements(하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다)
+* Bare minimum requirements(프로젝트의 최소 기능으로써 Demo Day까지는 구현 될 예정입니다)
 
   - Features
     * 로그인(소셜 로그인), 로그아웃, 회원가입, 마이페이지(유저CRUD)
