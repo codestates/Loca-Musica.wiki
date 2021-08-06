@@ -20,8 +20,7 @@
 
 ### Admin
 ![admin post](https://user-images.githubusercontent.com/81938778/128472439-0104363b-dd53-4d79-8a98-e5271fbccf43.jpg)
-
-![modal](https://user-images.githubusercontent.com/81938778/128472443-fc5fceae-c1c5-4a72-bee1-33747deb07c5.jpg)
+![searchModal](https://user-images.githubusercontent.com/81938778/128472899-b1656216-8e01-446f-a4b5-03329ce48767.jpg)
 
 
 ### User
