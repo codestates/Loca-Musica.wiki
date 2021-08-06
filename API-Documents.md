@@ -3,23 +3,50 @@
 * [API Documents 링크](https://loca-musica.gitbook.io/loca-musica/)
 * [API PDF 파일 다운로드](https://github.com/codestates/Dawn-on-server/files/6943765/spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757.pdf)
 
-* * *
-<img width="1414" alt="스크린샷 2021-08-05 오전 10 12 40" src="https://user-images.githubusercontent.com/58920833/128275686-bdfb2a1d-ac06-4e7e-9c40-b1157d11ab8c.png">
-
-* * *
-<img width="1426" alt="스크린샷 2021-08-05 오전 10 12 47" src="https://user-images.githubusercontent.com/58920833/128275714-e6e5f27a-d2b3-4656-b504-322bed7a5e14.png">
-
-* * *
-<img width="1426" alt="스크린샷 2021-08-05 오전 10 12 50" src="https://user-images.githubusercontent.com/58920833/128275744-c4c85f76-127a-4449-aa44-c9571afbde6e.png">
-
-* * *
-<img width="1428" alt="스크린샷 2021-08-05 오전 10 12 51" src="https://user-images.githubusercontent.com/58920833/128275763-99b91446-89ab-405d-844f-24f2b026ce7c.png">
-
-* * *
-<img width="1435" alt="스크린샷 2021-08-05 오전 10 12 53" src="https://user-images.githubusercontent.com/58920833/128275786-a81b6bf0-a3be-4bf9-8b18-335bc2d0ed3b.png">
-
-* * *
-<img width="1436" alt="스크린샷 2021-08-05 오전 10 12 54" src="https://user-images.githubusercontent.com/58920833/128275801-1550eaaa-843d-4704-9d5f-49b200c0d636.png">
-
-* * *
-<img width="1432" alt="스크린샷 2021-08-05 오전 10 12 55" src="https://user-images.githubusercontent.com/58920833/128275824-69f9fc4f-7e91-4d48-b62e-047c578e2cb2.png">
+* 아래는 API문서 이미지입니다(45장주의)
+* * * 
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_01](https://user-images.githubusercontent.com/58920833/128472071-51c286df-7f0a-461f-9585-13ebc13e0be0.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_02](https://user-images.githubusercontent.com/58920833/128472076-0d75bd49-deb4-4173-81e8-3d65f821553d.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_03](https://user-images.githubusercontent.com/58920833/128472080-a6bc8fe7-028c-4eaa-9c73-ae4f96fde46b.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_04](https://user-images.githubusercontent.com/58920833/128472082-671070b6-22ef-41ba-b157-7805bb31223a.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_05](https://user-images.githubusercontent.com/58920833/128472083-d9360625-9c82-4843-8d9b-f3c7f0e6dec3.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_06](https://user-images.githubusercontent.com/58920833/128472087-4b9d7436-fa2f-4ad3-826c-0d62beec98a2.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_07](https://user-images.githubusercontent.com/58920833/128472089-181790c1-01ad-4e2d-adb2-973ef5f8c729.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_08](https://user-images.githubusercontent.com/58920833/128472093-4f6d7837-5667-4ade-ac13-77d7eade3ea4.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_09](https://user-images.githubusercontent.com/58920833/128472095-f32a6378-ece1-4723-9e24-828068d83882.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_10](https://user-images.githubusercontent.com/58920833/128472098-aa6fade5-2135-46dd-b19c-3a2b6f8bc5ee.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_11](https://user-images.githubusercontent.com/58920833/128472099-1a419537-1bcf-4702-9013-816a04ef9282.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_12](https://user-images.githubusercontent.com/58920833/128472102-33a25adf-665d-4688-a1b8-a6b7cb69d5f8.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_13](https://user-images.githubusercontent.com/58920833/128472104-59e14f6f-0306-410d-988a-5b7f45733d0b.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_14](https://user-images.githubusercontent.com/58920833/128472107-f5648668-2ba6-4888-a4e2-ed01323c80ae.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_15](https://user-images.githubusercontent.com/58920833/128472110-5e39860e-96f8-42a5-8eb8-53a8646960a1.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_16](https://user-images.githubusercontent.com/58920833/128472112-39c08f1a-1347-4ea8-abdd-7faebbff535e.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_17](https://user-images.githubusercontent.com/58920833/128472115-40fbf621-f4ad-433a-a2d8-e6efa46a9b69.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_18](https://user-images.githubusercontent.com/58920833/128472119-ef886cea-a55d-42cf-afae-b9af3b3cf476.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_19](https://user-images.githubusercontent.com/58920833/128472121-5ad2838a-1df3-408c-88dd-42560fe01c91.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_20](https://user-images.githubusercontent.com/58920833/128472122-4ace69f5-e76e-4138-afc1-370e0c02d90f.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_21](https://user-images.githubusercontent.com/58920833/128472124-9495af1f-0ae7-4a2b-92f1-b0a2509a21f1.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_22](https://user-images.githubusercontent.com/58920833/128472126-acf10b23-24a1-4ea0-934e-964e335517e6.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_23](https://user-images.githubusercontent.com/58920833/128472129-0d0af958-56d8-4fa2-a5ba-2284b5000236.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_24](https://user-images.githubusercontent.com/58920833/128472131-36a30315-bcd9-44cf-a915-96267f5f19c0.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_25](https://user-images.githubusercontent.com/58920833/128472132-0c89783e-5ef6-47fd-b659-f22738671cb4.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_26](https://user-images.githubusercontent.com/58920833/128472134-dd5c2d22-f4fc-4d52-9537-556142960e59.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_27](https://user-images.githubusercontent.com/58920833/128472137-7292b862-835c-4b77-a16f-f794120b6947.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_28](https://user-images.githubusercontent.com/58920833/128472142-b1f8537b-8354-4857-be7f-32b8166b5bd1.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_29](https://user-images.githubusercontent.com/58920833/128472146-5d180c56-ddd8-4dc7-be29-631c9eedaee3.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_30](https://user-images.githubusercontent.com/58920833/128472151-3a934006-2626-49df-acb3-897491fd1360.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_31](https://user-images.githubusercontent.com/58920833/128472153-86d0b045-844d-44aa-91af-67945a131675.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_32](https://user-images.githubusercontent.com/58920833/128472156-a8238623-2a29-41a7-9dd0-db7e87f62736.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_33](https://user-images.githubusercontent.com/58920833/128472161-f61fb18f-2f38-4b4a-b98a-b90b8d5382a7.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_34](https://user-images.githubusercontent.com/58920833/128472164-4a344c9c-91f7-4b12-9626-24ea7e171538.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_35](https://user-images.githubusercontent.com/58920833/128472165-232d85f2-bf9f-4e81-bd41-b4824f0ea97d.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_36](https://user-images.githubusercontent.com/58920833/128472167-69a3c414-1fbd-4d39-a6fc-3d48403ec3e3.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_37](https://user-images.githubusercontent.com/58920833/128472168-7af14dfe-ec1d-4ed4-bd88-9e7ce002c381.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_38](https://user-images.githubusercontent.com/58920833/128472169-5ea4b1ba-9fcc-4146-bfdf-5ad52cdcf43a.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_39](https://user-images.githubusercontent.com/58920833/128472170-e36598d4-f4e2-40b0-8a68-9c722e0200ac.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_40](https://user-images.githubusercontent.com/58920833/128472173-31c9b1fe-b9a2-447b-910c-771bb0cbef1b.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_41](https://user-images.githubusercontent.com/58920833/128472176-c1fe4c30-0061-4946-b67f-63c20c8ff246.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_42](https://user-images.githubusercontent.com/58920833/128472178-1573ac61-da14-4019-9374-998355126929.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_43](https://user-images.githubusercontent.com/58920833/128472180-637809a9-b797-450d-b62f-d71ba44e7f6d.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_44](https://user-images.githubusercontent.com/58920833/128472183-39c4db62-494a-4507-bef6-320b30ed7865.jpg)
+![spaces_-MgDkEkPprePx4Ev9597_pdf_2112922757_페이지_45](https://user-images.githubusercontent.com/58920833/128472185-e12a716f-efe8-4379-acc4-3645c1f96cb1.jpg)
