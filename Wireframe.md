@@ -9,13 +9,19 @@
 
 
 ### Main
-![main](https://user-images.githubusercontent.com/81938778/128274497-dc83b80d-1451-4fce-bb2f-0892b7345faf.jpg)
+![main](https://user-images.githubusercontent.com/81938778/128472387-fa9e92a5-7f87-402e-87ab-ed92934ad87d.jpg)
 
-![pick](https://user-images.githubusercontent.com/81938778/128274503-957f8d6a-91f0-4ec7-8af2-ef9ffc6c81f9.jpg)
+![recommand](https://user-images.githubusercontent.com/81938778/128472406-7e116b6d-165a-4e70-bb21-3a6d7d0290b9.jpg)
 
-![result](https://user-images.githubusercontent.com/81938778/128274508-0ab24783-13af-4f12-b4f6-d61f0c26befc.jpg)
+![result](https://user-images.githubusercontent.com/81938778/128472429-fd6d6870-e65c-4733-b5bb-d3dca8e9607d.jpg)
 
-![detail](https://user-images.githubusercontent.com/81938778/128274529-cb3902cc-c645-424e-a7fa-49eacee757c4.jpg)
+![detail](https://user-images.githubusercontent.com/81938778/128472442-9d4edc13-5426-4e88-909a-ecfef1450f08.jpg)
+
+
+### Admin
+![admin post](https://user-images.githubusercontent.com/81938778/128472439-0104363b-dd53-4d79-8a98-e5271fbccf43.jpg)
+
+![modal](https://user-images.githubusercontent.com/81938778/128472443-fc5fceae-c1c5-4a72-bee1-33747deb07c5.jpg)
 
 
 ### User
