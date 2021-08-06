@@ -1,6 +1,6 @@
 ## System Architecture
 
-### Front-End 시스템 아키텍쳐
+### [Front-End 시스템 아키텍쳐](https://miro.com/app/board/o9J_l5gVfg0=/)
 <img width="912" alt="스크린샷 2021-08-05 오전 9 43 12" src="https://user-images.githubusercontent.com/58920833/128273532-3eb980ae-7805-449d-bebc-73ee8db64dc7.png">
 
 ### Back-End 시스템 아키텍쳐
