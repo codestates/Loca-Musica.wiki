@@ -8,4 +8,4 @@
 ### Back-End 시스템 아키텍쳐 
 [링크](https://miro.com/app/board/o9J_l3oaJS4=/)
 
-[Loca Musica backend (3).pdf](https://github.com/codestates/Loca-Musica/files/6943982/Loca.Musica.backend.3.pdf)
+![Loca Musica backend (3)](https://user-images.githubusercontent.com/4121550/128475164-35ef331e-a728-4b0d-87b0-d3c30986cc7e.png)
