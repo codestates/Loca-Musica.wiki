@@ -15,7 +15,7 @@
 
 ![result](https://user-images.githubusercontent.com/81938778/128472429-fd6d6870-e65c-4733-b5bb-d3dca8e9607d.jpg)
 
-![detail](https://user-images.githubusercontent.com/81938778/128472442-9d4edc13-5426-4e88-909a-ecfef1450f08.jpg)
+![detail](https://user-images.githubusercontent.com/81938778/128651919-aa83e7b9-fd72-4f32-9b71-5a6293cd7f0e.jpg)
 
 
 ### Admin
