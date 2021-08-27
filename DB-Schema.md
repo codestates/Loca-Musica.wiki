@@ -2,4 +2,4 @@
 
 <a href="https://dbdiagram.io/d/6109da302ecb310fc3bc4492">DB Schema 링크</a>
 
-![overture (14)](https://user-images.githubusercontent.com/58920833/129819490-e5ac0215-e1f7-4e61-ad8c-2a4c96fd5e00.png)
+![overture](https://user-images.githubusercontent.com/58920833/131080240-a8783f66-6600-482e-be24-4ce29fca3aa1.png)
