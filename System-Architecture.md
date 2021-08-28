@@ -8,4 +8,4 @@
 ### Back-End 시스템 아키텍쳐 
 [링크](https://miro.com/app/board/o9J_l3oaJS4=/)
 
-<img width="1040" alt="스크린샷 2021-08-06 오후 4 47 17" src="https://user-images.githubusercontent.com/58920833/128475788-4d94ae11-44f6-41de-bbd4-536f3c3a8b07.png">
+<img width="1040" alt="스크린샷 2021-08-06 오후 4 47 17" src="https://user-images.githubusercontent.com/58920833/131076879-12c18323-fca4-45c9-a22b-47da9646e05a.png">
