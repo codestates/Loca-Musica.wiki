@@ -1,6 +1,6 @@
 ## Final App View
 
-### 전체기능소개(반응형)
+### 전체 기능소개(반응형)
 ![반응형로그인부터](https://user-images.githubusercontent.com/58920833/131307568-ff9455f4-c73f-42d8-9697-cf72e9caa734.gif)
 
 ### 반응형 전환(메인페이지)
