@@ -1,5 +1,14 @@
 ## Final App View
 
+### 전체기능소개(반응형)
+![반응형로그인부터](https://user-images.githubusercontent.com/58920833/131307568-ff9455f4-c73f-42d8-9697-cf72e9caa734.gif)
+
+### 반응형 전환(메인페이지)
+![반응형](https://user-images.githubusercontent.com/58920833/131306664-6e8c7125-3cb8-4f93-af2a-e26457388337.gif)
+
+### 반응형 전환(상세페이지)
+![상세페이지 반응형](https://user-images.githubusercontent.com/58920833/131306670-39b7ac40-04f5-4137-bcfa-09b2b15f8214.gif)
+
 ### 랜딩페이지
 ![랜딩페이지](https://user-images.githubusercontent.com/58920833/131305757-f05f9c08-1b1d-4949-90a0-33753a6b18e5.gif)
 
@@ -29,10 +38,3 @@
 
 ### 마이페이지
 ![마이페이지gif640](https://user-images.githubusercontent.com/58920833/131304205-c229c071-2e04-44d1-82fe-b1d0fd6303c8.gif)
-
-### 반응형 전환(메인페이지)
-![반응형](https://user-images.githubusercontent.com/58920833/131306664-6e8c7125-3cb8-4f93-af2a-e26457388337.gif)
-
-### 반응형 전환(상세페이지)
-![상세페이지 반응형](https://user-images.githubusercontent.com/58920833/131306670-39b7ac40-04f5-4137-bcfa-09b2b15f8214.gif)
-
