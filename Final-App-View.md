@@ -1,7 +1,7 @@
 ## Final App View
 
 ### 전체 기능소개(반응형)
-![반응형로그인부터](https://user-images.githubusercontent.com/58920833/131307568-ff9455f4-c73f-42d8-9697-cf72e9caa734.gif)
+![모바일 서비스전반](https://user-images.githubusercontent.com/58920833/131308857-9ce3f339-c6c2-4330-a13e-04541895a462.gif)
 
 ### 반응형 전환(메인페이지)
 ![반응형](https://user-images.githubusercontent.com/58920833/131306664-6e8c7125-3cb8-4f93-af2a-e26457388337.gif)
